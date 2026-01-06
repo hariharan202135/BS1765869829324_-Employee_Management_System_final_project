@@ -25,7 +25,7 @@ Frontend on Netlify
 🌐 Live Deployment Links
 
 Frontend (Netlify):
-👉 https://employemanagmentfinalfrontend.netlify.app
+👉 https://employeemanagmentfrontendbs1.netlify.app
 
 Backend API (Render):
 👉 https://employee-managment-system-backend-8.onrender.com
